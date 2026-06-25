@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+langchain-community
+pymupdf
+neo4j
+faiss-cpu
+openai
+python-dotenv
+fastapi
+uvicorn
+streamlit
+pyvis
+ragas
+pytest
+pydantic
